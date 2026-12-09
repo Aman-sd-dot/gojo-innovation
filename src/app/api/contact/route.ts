@@ -2,6 +2,8 @@ import { NextResponse } from 'next/server';
 import { prisma } from '@/lib/database/prisma';
 import type { InquiryType as PrismaInquiryType } from '@prisma/client';
 
+export const dynamic = 'force-dynamic';
+
 const ALLOWED_METHODS = ['POST'];
 
 const allowedInquiryTypes = [
